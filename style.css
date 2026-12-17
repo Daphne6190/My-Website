@@ -1,0 +1,101 @@
+body{
+    background-color: #080707;
+    opacity: 1.0;
+    
+}  
+
+main{
+    
+}
+
+.main-nav{
+    background-color: #c0c0c0;
+    height: 32px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+a{
+    color: #080707;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 28px;
+
+}
+
+a:hover{
+    color: #fa390f;
+}
+
+.description{
+    
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.work{
+}
+
+#btn1{
+    background-color: #fa390f;
+    color: #080707;
+    border-radius: 48px;
+    height: 64px;
+    width: 256px;
+    font-size: 28px;
+}
+
+#btn2{
+    background-color: #c0c0c0;
+    color: #080707;
+    border-radius: 48px;
+    height: 64px;
+    width: 256px;
+    font-size: 28px;
+}
+
+#btn1:hover{
+    
+}
+.self-portrait{
+    border-radius: 0px;
+    width: 450px;
+    height: 500px;
+    flex: 1;
+    border: 2px;
+    border-color: #c0c0c0;
+    
+}
+
+p{
+    color: #c0c0c0;
+    text-align: left;
+    font-size: larger;
+}
+
+h1{
+    color: #c0c0c0;
+    font-size: 48px;
+}
+
+strong{
+    color: #fa390f;
+}
+
+h2{
+    color: #c0c0c0;
+}
+
+.instagram, .tiktok, .youtube{
+    background-color: #c0c0c0;
+    width: 200px;
+    height: 200px;
+    margin: 20px;
+}
+
+address{
+    color: #c0c0c0;
+    
+}
+
